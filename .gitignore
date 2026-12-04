@@ -1,0 +1,11 @@
+# Generated build output and tool caches
+build/
+.gradle/
+.kotlin/
+
+# Machine-specific SDK paths and IDE state
+local.properties
+**/xcuserdata/
+*.xcuserstate
+.idea/
+.DS_Store
